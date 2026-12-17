@@ -1,0 +1,682 @@
+{
+ "built": "2026-12-17T17:38:06+00:00",
+ "jobs": {
+  "AK": {
+   "bytes": 4920,
+   "jobs": 262,
+   "sha256": "d82ef1fc9c937ae31a578b1b20e14bd295c45d87947594375c3274d65135733a"
+  },
+  "AL": {
+   "bytes": 3452,
+   "jobs": 111,
+   "sha256": "5d8e57023b6de5a2c05570f9cd8c624c85326262d046b0a853937dddb6b4b86a"
+  },
+  "AR": {
+   "bytes": 23461,
+   "jobs": 855,
+   "sha256": "e5fa2d111d318a77b46f9796204b493a091aa8fb0abaa8ef7bf8b2b87fb074c8"
+  },
+  "AZ": {
+   "bytes": 60723,
+   "jobs": 2344,
+   "sha256": "188c2971bbe1676444e53ed2416b5ea97c67d2a38de6eabb8b8205f5749dc461"
+  },
+  "CA": {
+   "bytes": 32102,
+   "jobs": 1210,
+   "sha256": "764f9379b9623707a2a86bd35225621e14215c893ecd53e901c724792872b27e"
+  },
+  "CO": {
+   "bytes": 20850,
+   "jobs": 824,
+   "sha256": "ba3d46f7d4ba6dfba6159feb6189a7f04f7a427c7ee67574efc64f2434eaa52f"
+  },
+  "CT": {
+   "bytes": 8841,
+   "jobs": 342,
+   "sha256": "b73632d510d859a141bdfe520d2d8a321b4a0ec38c2a99b8ad1f62b39ffc0012"
+  },
+  "DC": {
+   "bytes": 1331,
+   "jobs": 35,
+   "sha256": "71e7008889f405f96f500e7e92a8652b9d477b31874e6079455e612cff12f7db"
+  },
+  "DE": {
+   "bytes": 427,
+   "jobs": 7,
+   "sha256": "94360cce267857d8c0a57e87ac8fa3a8b25d1218bfe56c85c74fb2b1acd09bb3"
+  },
+  "FL": {
+   "bytes": 102500,
+   "jobs": 4726,
+   "sha256": "d0088ee8c8ea3fb52f87f37de469ce4d25fa6a853dcd7a9b28990a535d1d51a6"
+  },
+  "GA": {
+   "bytes": 53761,
+   "jobs": 2230,
+   "sha256": "93146625a7fd9d98d4352f6b6f4b75c964f2c1338712112ea8c6c0e62a78c912"
+  },
+  "HI": {
+   "bytes": 320,
+   "jobs": 2,
+   "sha256": "ac6a9fade83823315a9393acc76c3ce18667ae6985c2883d54df4016cab7e1dd"
+  },
+  "IA": {
+   "bytes": 86779,
+   "jobs": 3462,
+   "sha256": "7119bd57331bb51fe2aded666b08b07f6216b8ebe1f9086891cb993dfb25d567"
+  },
+  "ID": {
+   "bytes": 2775,
+   "jobs": 80,
+   "sha256": "727b5e71a4a2ba42c235b09c3c15151c529549a9a0b4d2b9b2a1986f6f125138"
+  },
+  "IL": {
+   "bytes": 21234,
+   "jobs": 886,
+   "sha256": "3a18cf20e87e01bc514e6c7986dc220e67cd4a68fae0d56b8d463bb786fb20ac"
+  },
+  "IN": {
+   "bytes": 28283,
+   "jobs": 1168,
+   "sha256": "1a56497093d0e784abca57033e7789f5731a866f69483834bae433b7e1ca0ec1"
+  },
+  "KS": {
+   "bytes": 23025,
+   "jobs": 865,
+   "sha256": "4d696ab11c5e48a63f29053b511dc152aa93da31557383297a45246ea1e37add"
+  },
+  "KY": {
+   "bytes": 61460,
+   "jobs": 2204,
+   "sha256": "30e98d279a147fb2cd4034666f1d48601166795443e9b9ac2919e7f8714587fa"
+  },
+  "LA": {
+   "bytes": 23277,
+   "jobs": 883,
+   "sha256": "15af9a85ce987cbc6d9f6f4d980660ecc914ec43300c01d6aa4bdda56cbe14f6"
+  },
+  "MA": {
+   "bytes": 175292,
+   "jobs": 5685,
+   "sha256": "9d3d848f695c22b6184fb111694e73309e698ab24fd3f099fa29e8309c495d69"
+  },
+  "MD": {
+   "bytes": 15802,
+   "jobs": 669,
+   "sha256": "53a7d778e7fa01d8131cab7f9b20846f65483b009cc50c8ae6e5abe56d426ad1"
+  },
+  "ME": {
+   "bytes": 10605,
+   "jobs": 417,
+   "sha256": "648eaafe4abfd5a7a177eff117e5f9a067199dcddf8a32efeac135aedc508d28"
+  },
+  "MI": {
+   "bytes": 44961,
+   "jobs": 1523,
+   "sha256": "124490d283f2009666a5709a213b9717417fc12aaf59fe6453773b8cae19e05f"
+  },
+  "MN": {
+   "bytes": 11820,
+   "jobs": 429,
+   "sha256": "24b1942a9057e5f4e2e6e1a43473404f3ad229bc4b82fbe284658a7a3234062e"
+  },
+  "MO": {
+   "bytes": 63622,
+   "jobs": 2246,
+   "sha256": "00d2ebd3980c738998e9752e8925e0cb6207256ac7e1bdd03c42401794d26c93"
+  },
+  "MS": {
+   "bytes": 9857,
+   "jobs": 381,
+   "sha256": "ae9315a6d5e29d78ce0d06735a0803d2c00c33de0f4a0593d61ea33963e7de90"
+  },
+  "MT": {
+   "bytes": 3987,
+   "jobs": 145,
+   "sha256": "35a53789b1b653e7c9001cfeb8809fa54b637a58ed5fe6bb36524168b2c506b6"
+  },
+  "NC": {
+   "bytes": 192018,
+   "jobs": 6589,
+   "sha256": "32a3d858a1433af5502a35eabec87e646f62a0a0ab85241a23938d495a505777"
+  },
+  "ND": {
+   "bytes": 2376,
+   "jobs": 79,
+   "sha256": "86b91a90a010fc1c23660cb0457fa7cb56c18f34c3481cb46398e8bac83ffb4a"
+  },
+  "NE": {
+   "bytes": 22329,
+   "jobs": 881,
+   "sha256": "917d4f0a9e5cfad7665b6d10b87ebc17b6d0bbd5c5898b342a7027f1495b334e"
+  },
+  "NH": {
+   "bytes": 21962,
+   "jobs": 831,
+   "sha256": "a64b3d3ac4d3ca786438bd1a58f101388f10422f7f195610b7b027a95b028135"
+  },
+  "NJ": {
+   "bytes": 12091,
+   "jobs": 444,
+   "sha256": "fff3f54461bb23965bda28fe08d8eee6041e1077ca6c116820d9922d626eb2d4"
+  },
+  "NM": {
+   "bytes": 16317,
+   "jobs": 622,
+   "sha256": "c38636740afbc9738e1ac17cce0dcbc464bb748b499c538a7658d2bbad241b55"
+  },
+  "NV": {
+   "bytes": 32048,
+   "jobs": 1781,
+   "sha256": "0efaf89cd3dbe6f87896007839acb56ee9289aba9d2ac1fb08204723102e5762"
+  },
+  "NY": {
+   "bytes": 11667,
+   "jobs": 473,
+   "sha256": "2b4252f2e931dba2a957630aea356ddab035518a21847cb575c5cef4ae7e38ce"
+  },
+  "OH": {
+   "bytes": 95702,
+   "jobs": 4410,
+   "sha256": "9efad830bb156979dd2d93204c86a00241ea924017d8d7a515092fd8c4fab1cd"
+  },
+  "OK": {
+   "bytes": 20668,
+   "jobs": 806,
+   "sha256": "cdec3cca6810fa1e69110f2f9b38197b9a0b0b532ba8264b31dd8c2a97b45583"
+  },
+  "OR": {
+   "bytes": 37087,
+   "jobs": 1138,
+   "sha256": "fc2a282d7c8c9c7e173ad7026d2a3b02e58afb7beef41936d46ed472997bd7af"
+  },
+  "PA": {
+   "bytes": 43984,
+   "jobs": 1505,
+   "sha256": "efe1ee44c2338176ebd8983d549cea109f088fc85b28b1ab4dab5d06479525aa"
+  },
+  "RI": {
+   "bytes": 17400,
+   "jobs": 651,
+   "sha256": "b48034bc96c6af7b12cbc3b0f3c57620d790c980e2a6f9bf20e8ba2025d3bc68"
+  },
+  "SC": {
+   "bytes": 62128,
+   "jobs": 2967,
+   "sha256": "dc488878b38d0daf366fb7417b5ae4ae219396df057cc7caf393451470a00b75"
+  },
+  "SD": {
+   "bytes": 8436,
+   "jobs": 285,
+   "sha256": "ce86eba67d5d52e73adc323bdb8745e2bd4671d11875ec0bbb1393508a8033bd"
+  },
+  "TN": {
+   "bytes": 9444,
+   "jobs": 343,
+   "sha256": "148b19230520c9ebf8f80b0c0a8b6dccdfbefbad940f7828b96e9a8022a5af3a"
+  },
+  "TX": {
+   "bytes": 246460,
+   "jobs": 8286,
+   "sha256": "3583beb4e9d78c136749fe4531c5bda0ac2f7c776060b818773836d466502133"
+  },
+  "UT": {
+   "bytes": 6654,
+   "jobs": 232,
+   "sha256": "c00f0e5bbcbbcf7357e969c95bd7c0ba9e9b75d678a25b6fada29fe3d5e54c13"
+  },
+  "VA": {
+   "bytes": 104467,
+   "jobs": 3631,
+   "sha256": "8be1feef801f458e5e0082049b73bd712a21e6fc649e61aa345a77888b3f8e62"
+  },
+  "VT": {
+   "bytes": 19501,
+   "jobs": 718,
+   "sha256": "34e022d2e766c1f110572137008f772895baf4ccea958023670a08d6a9417d99"
+  },
+  "WA": {
+   "bytes": 35707,
+   "jobs": 1292,
+   "sha256": "eed6798af9dcabdebef78d6946cd59ff0e6aad1829fc63893dbbd29941631449"
+  },
+  "WI": {
+   "bytes": 606,
+   "jobs": 9,
+   "sha256": "ac8b38c4f59dff6500d7e141da6b28a790424db239356a58a78d3753c974d9b3"
+  },
+  "WV": {
+   "bytes": 5281,
+   "jobs": 196,
+   "sha256": "7220ef45249f9db909837ceff4dff55cbaf11f767f0bd1116f3601e32710b93b"
+  },
+  "WY": {
+   "bytes": 6443,
+   "jobs": 263,
+   "sha256": "2df6c45f5a10c43772e895e36a6b597d04aa9155f8e4d82fd3a8e03947805745"
+  },
+  "remote": {
+   "bytes": 4087,
+   "jobs": 109,
+   "sha256": "256f09a04f2fa63ad6115f4c6e767704b6f7b9f692ce731dead4f385107c5fa7"
+  }
+ },
+ "lists": {
+  "ahrq": {
+   "label": "Health systems (AHRQ Compendium of U.S. Health Systems)",
+   "terms": "U.S. federal government data (Agency for Healthcare Research and Quality), free to use with attribution; only system names, places and bed counts are used"
+  },
+  "cms": {
+   "label": "Hospitals (CMS Hospital General Information)",
+   "terms": "U.S. federal government data (Centers for Medicare & Medicaid Services), public domain"
+  },
+  "dotgov": {
+   "label": "Cities, counties and states (CISA .gov domain list)",
+   "terms": "U.S. federal government data (CISA), public domain (CC0)"
+  },
+  "ipeds": {
+   "label": "Colleges and universities (IPEDS, NCES)",
+   "terms": "U.S. federal government data (National Center for Education Statistics), public domain"
+  },
+  "nces": {
+   "label": "School districts (NCES Common Core of Data)",
+   "terms": "U.S. federal government data (National Center for Education Statistics), public domain"
+  }
+ },
+ "seed": {
+  "boards": 59352,
+  "bytes": 1403962,
+  "sha256": "c298c4dc52ff2e41bb063283a604e4e29a941c22fd917d024c260021ee735f03"
+ },
+ "sources": {
+  "hn": {
+   "attribution": {
+    "link": "https://news.ycombinator.com/",
+    "name": "Hacker News",
+    "note": "From the monthly Ask HN: Who is hiring? thread. Each job links to the original comment."
+   },
+   "label": "Hacker News: Who is hiring"
+  },
+  "schoolspring": {
+   "attribution": {
+    "link": "https://www.schoolspring.com/",
+    "name": "SchoolSpring",
+    "note": "From SchoolSpring's public job search. Apply through the original posting."
+   },
+   "label": "School jobs (SchoolSpring)"
+  }
+ },
+ "states": {
+  "AK": {
+   "bytes": 20242,
+   "employers": 380,
+   "sha256": "051543105fb42396839f4289f84a883b4383761f093a1e06464786f7693e82b5"
+  },
+  "AL": {
+   "bytes": 94013,
+   "employers": 1641,
+   "sha256": "bcdeb690a526a5a7833cfb167c951ad3f1186a101fe5529eb941ec42bfc59268"
+  },
+  "AR": {
+   "bytes": 57738,
+   "employers": 1019,
+   "sha256": "1b2a9cade5737df431b2c7715aa63434df7333e6b60fe36dcd001cdbd6f61ad8"
+  },
+  "AZ": {
+   "bytes": 144704,
+   "employers": 2785,
+   "sha256": "4069fce1676634de30496f5b862c76a1ec1dbd8ea7e19c4a0afdc8428cadc21e"
+  },
+  "CA": {
+   "bytes": 508815,
+   "employers": 7725,
+   "sha256": "d39288f162857f56536f57e00d917c821744590135155b966ec8606bf44ec7d7"
+  },
+  "CO": {
+   "bytes": 159198,
+   "employers": 3042,
+   "sha256": "6bd4550353afc462394b515f7da6edc8c85b2cba45301e43f9708f1b2860691b"
+  },
+  "CT": {
+   "bytes": 85253,
+   "employers": 1490,
+   "sha256": "751eaa4379bd47498da1cc76da5b1c58980112fba614939fe2bc9d4230bc8135"
+  },
+  "DC": {
+   "bytes": 79104,
+   "employers": 2007,
+   "sha256": "a419066a05eb07bf69f2afd8bd3a69fe88230c9f63efb96eaea26781cfcbd3ad"
+  },
+  "DE": {
+   "bytes": 30805,
+   "employers": 609,
+   "sha256": "b9882b1fe0fecdc1c68f0f7964c15daf7d710b41c56654ede2d2a3c1a06cf902"
+  },
+  "FL": {
+   "bytes": 319147,
+   "employers": 4672,
+   "sha256": "d51198f2baab6ecbd4c2c82c086c84577e95b6f53ef7556fed9e712c4c7cb53b"
+  },
+  "GA": {
+   "bytes": 210238,
+   "employers": 3592,
+   "sha256": "06bdbffc6023b5c665b6216a24d2473d784bf9625998660fdc697cfb7784e3d0"
+  },
+  "HI": {
+   "bytes": 26663,
+   "employers": 519,
+   "sha256": "5a9b274a9b7f42621a3406c296c7269f1e347ef9f49b12105ed5a525b96aef7c"
+  },
+  "IA": {
+   "bytes": 76964,
+   "employers": 1283,
+   "sha256": "8ab7f0021ef2f8e7ee93b7ec2ac72681ae2b4573e7abcea637b0835a90b005b8"
+  },
+  "ID": {
+   "bytes": 45784,
+   "employers": 888,
+   "sha256": "4c4520ec6e762ff99452e0b67ef74e6ffcc0a460a21a2611f16673a997a02eea"
+  },
+  "IL": {
+   "bytes": 258144,
+   "employers": 4301,
+   "sha256": "dd036e6049fe546814a94516448cdceadcc8306c29ccec1cf58ee62c65a9050e"
+  },
+  "IN": {
+   "bytes": 147615,
+   "employers": 2441,
+   "sha256": "71ea10f9254db9ba2aeecdddcacc3c45972419b5a675d890eff1450dc9fbceef"
+  },
+  "KS": {
+   "bytes": 73636,
+   "employers": 1355,
+   "sha256": "f0ad0fdc5effe72542e3bf72a8dbf1ad929e5acf9291f162992dce91f8dc2100"
+  },
+  "KY": {
+   "bytes": 87214,
+   "employers": 1535,
+   "sha256": "08abce9de02d0a078e220f9ef5ab6d488658cbaa704fdcddf952243ac5a20fd8"
+  },
+  "LA": {
+   "bytes": 79141,
+   "employers": 1356,
+   "sha256": "e4671f72d3945a5655a3dfab552be40447dc8d21d4bbcfc467e824d33d54501c"
+  },
+  "MA": {
+   "bytes": 187721,
+   "employers": 3336,
+   "sha256": "f08d765afcf912ad35f98f52f338f60f574d86f7db859b472c35db2316f0cd8f"
+  },
+  "MD": {
+   "bytes": 138603,
+   "employers": 2326,
+   "sha256": "e84100d258f6e9deeab69c9d3e75b0b60406a4ed76495c65e6aaabb69a68b573"
+  },
+  "ME": {
+   "bytes": 37373,
+   "employers": 656,
+   "sha256": "60e797d62d181a6e3bbec2b6b455f75b107587a327f313971a1c5fc8794d1f48"
+  },
+  "MI": {
+   "bytes": 164721,
+   "employers": 2562,
+   "sha256": "33009f06f8024faed4ea59ea123a7f3670fdd67355058434950889be3776909e"
+  },
+  "MN": {
+   "bytes": 135185,
+   "employers": 2205,
+   "sha256": "0dbfbd3c339ab4224db27157ea062f768db6c6534c2c99c49d4a5dccd7f31965"
+  },
+  "MO": {
+   "bytes": 129708,
+   "employers": 2258,
+   "sha256": "9375b74577d6081674f0d17d08798bfbfcadeddecb519c90456cc2d9bb8ecefd"
+  },
+  "MS": {
+   "bytes": 49287,
+   "employers": 846,
+   "sha256": "ffb33e3c8aef8f287b1e683d3fa5e9349d0f5dae7024fa151e6cd7bb7f6d1961"
+  },
+  "MT": {
+   "bytes": 28377,
+   "employers": 532,
+   "sha256": "000d02d3265270ae748573a1b2f31e3f567447e47b7de07f2f920a97fb41bc95"
+  },
+  "NC": {
+   "bytes": 205886,
+   "employers": 3390,
+   "sha256": "1c8204011503043a8a0598221d49548276607afacd95319f79debbcab9bcf85c"
+  },
+  "ND": {
+   "bytes": 27201,
+   "employers": 504,
+   "sha256": "5fe9bec7aa60a9960818bcefbfcba832ac0dcaf06884014123ad7c200e4d33d1"
+  },
+  "NE": {
+   "bytes": 53219,
+   "employers": 997,
+   "sha256": "f0ea57864f2c0375972f51463d2569bd9032b96876d9135e398b5aa3b5cb5890"
+  },
+  "NH": {
+   "bytes": 47618,
+   "employers": 843,
+   "sha256": "b905f42512e9782d682401bd90853c6faf2f290f0f5e5b6051e97bb90b7df03c"
+  },
+  "NJ": {
+   "bytes": 165293,
+   "employers": 2482,
+   "sha256": "6827031789d2fc819bb1455c0def3a41d343d426332c5027db954cfd91a3a73a"
+  },
+  "NM": {
+   "bytes": 47292,
+   "employers": 927,
+   "sha256": "c8ea77a5f5a40352681f44b084aefb953cc1ebc402ba5bd639395d90f6438ee0"
+  },
+  "NV": {
+   "bytes": 74631,
+   "employers": 1579,
+   "sha256": "4984c5b296014f34b91ac68d39cfeb4cd5153eefdde6d13e187a66d6b9f0d464"
+  },
+  "NY": {
+   "bytes": 331086,
+   "employers": 5995,
+   "sha256": "14970011c926eb336dc12b0cb49765308defe8a0bc1252c9ad6b386c9bf3baad"
+  },
+  "OH": {
+   "bytes": 224250,
+   "employers": 3395,
+   "sha256": "77c1e70e72f1a62f088eb0e0776f6726fdbe21e746e3959c4c41a87b79e34d81"
+  },
+  "OK": {
+   "bytes": 74896,
+   "employers": 1380,
+   "sha256": "3942c9a49185736d587163c412fce7532f0cf204d8162bf7ad6ad2d12b364d9e"
+  },
+  "OR": {
+   "bytes": 89426,
+   "employers": 1661,
+   "sha256": "e082dd13eade7e3cb587ecb672321c4db3cc3100033be2d556860b373ace00ee"
+  },
+  "PA": {
+   "bytes": 256207,
+   "employers": 3680,
+   "sha256": "c27708a2a96e300d9a2a4910bf89fb49b25bb40f4bc3006af655fdcf1760d917"
+  },
+  "PR": {
+   "bytes": 10676,
+   "employers": 210,
+   "sha256": "3ed7ec885c322bd63bf2604a21b065e1577a61ccb7d1606d9c5bb071e48b8df1"
+  },
+  "RI": {
+   "bytes": 29671,
+   "employers": 590,
+   "sha256": "a7d227615d38897979513be19eba52d7efd99de4ade1094c8b85fb50571d4076"
+  },
+  "SC": {
+   "bytes": 110508,
+   "employers": 1911,
+   "sha256": "02ad579ab49465d788438ca8dde189668b184e2f9be4ff76a2a318ad5b869ec0"
+  },
+  "SD": {
+   "bytes": 26207,
+   "employers": 471,
+   "sha256": "8b9d70ef96a7d7ded19571e74c7b56db4dc3eb38991b8b382fde9514e2319583"
+  },
+  "TN": {
+   "bytes": 145678,
+   "employers": 2601,
+   "sha256": "ad9ed84f5bd158881934285b2be3b70dab44457c16b09b69ad39c5869948af2b"
+  },
+  "TX": {
+   "bytes": 453152,
+   "employers": 6836,
+   "sha256": "caff5478c5fde0b8e4ca32e00aeff4669a749a2769d75ff9d450a00ed8556e2d"
+  },
+  "UT": {
+   "bytes": 77467,
+   "employers": 1530,
+   "sha256": "e1426aa94969f7a4dc0def92d346b1fd32ae754fc682e92ba7b5f41019571130"
+  },
+  "VA": {
+   "bytes": 198366,
+   "employers": 3253,
+   "sha256": "d9e2449fc84b274adc777f7d42ad1c3ce35a8b7ee52ad2dc069311af8c1b4551"
+  },
+  "VT": {
+   "bytes": 24760,
+   "employers": 435,
+   "sha256": "eccd44dc7167caf954d34a2e1157bcae2ba86638b9196155c386215eacef8306"
+  },
+  "WA": {
+   "bytes": 152522,
+   "employers": 2846,
+   "sha256": "40ec09c3731194a798091556e972ac76fb469ac94f9fc722411340881dde85da"
+  },
+  "WI": {
+   "bytes": 131125,
+   "employers": 2075,
+   "sha256": "d7dc5468be41dfe4ffea088731235e00820189b2dcc67a964c3b6bd16fcd4ce1"
+  },
+  "WV": {
+   "bytes": 33223,
+   "employers": 586,
+   "sha256": "a8339a419519ae06b063ee04b1e0b0d3f02ce17b73e526a09e94b0a0d9e8352f"
+  },
+  "WY": {
+   "bytes": 19186,
+   "employers": 361,
+   "sha256": "9297d5c700343b6afa28a8e422efc40898dd26288c0e780f93eaf2ce78b6be47"
+  },
+  "remote": {
+   "bytes": 134140,
+   "employers": 5000,
+   "sha256": "4a3cc9862e10bfa91e8aaf7e2fcfde25c0680c0255fb088c7688ad50523e3da4"
+  }
+ },
+ "stats": {
+  "boards_known": 63374,
+  "discovered_new": {
+   "res": 59,
+   "wdc": 106
+  },
+  "employers": 39868,
+  "http": {
+   "all_requests": 49160,
+   "bytes": 1149282653,
+   "errors": 6434,
+   "plain": 699168625,
+   "requests": 11506,
+   "rests": 382,
+   "robots_blocked": 11267,
+   "wire": 699168625
+  },
+  "public_lists": {
+   "ahrq": {
+    "checked": 0,
+    "employers": 639,
+    "hit": 0,
+    "home": 0,
+    "known_hits": 169,
+    "looked_up_total": 636,
+    "resolved_total": 169,
+    "systems": {}
+   },
+   "cms": {
+    "checked": 329,
+    "employers": 4097,
+    "hit": 38,
+    "home": 66,
+    "known_hits": 42,
+    "looked_up_total": 838,
+    "resolved_total": 80,
+    "systems": {
+     "adp": 3,
+     "bamboohr": 1,
+     "icims": 9,
+     "jsonld": 3,
+     "oracle": 2,
+     "paycom": 2,
+     "saashr": 1,
+     "ukg": 8,
+     "workday": 9
+    }
+   },
+   "dotgov": {
+    "checked": 309,
+    "employers": 9915,
+    "hit": 20,
+    "home": 215,
+    "known_hits": 6,
+    "looked_up_total": 472,
+    "resolved_total": 26,
+    "systems": {
+     "adp": 4,
+     "bamboohr": 1,
+     "jazzhr": 1,
+     "jsonld": 5,
+     "paycom": 4,
+     "paylocity": 1,
+     "taleo": 1,
+     "workday": 3
+    }
+   },
+   "ipeds": {
+    "checked": 68,
+    "employers": 2458,
+    "hit": 13,
+    "home": 62,
+    "known_hits": 150,
+    "looked_up_total": 689,
+    "resolved_total": 163,
+    "systems": {
+     "applitrack": 1,
+     "jsonld": 1,
+     "oracle": 1,
+     "paycom": 1,
+     "successfactors": 2,
+     "workday": 7
+    }
+   },
+   "nces": {
+    "checked": 376,
+    "employers": 11228,
+    "hit": 54,
+    "home": 237,
+    "known_hits": 1703,
+    "looked_up_total": 6933,
+    "resolved_total": 1757,
+    "systems": {
+     "applitrack": 30,
+     "jsonld": 1,
+     "oracle": 1,
+     "paylocity": 1,
+     "schoolspring": 19,
+     "workday": 2
+    }
+   }
+  },
+  "run_minutes": 277.0
+ },
+ "v": 1
+}
